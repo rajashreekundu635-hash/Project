@@ -1,0 +1,70 @@
+.quiz-container {
+  width: 60%;
+  margin: 0 auto;
+  padding: 20px;
+  background: aqua;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.option {
+  padding: 10px;
+  margin-bottom: 8px;
+  background: bisque;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.option:hover {
+  background: #f0f0f0;
+}
+
+.correct {
+  background-color:lightgreen; /* Green */
+  border-color: #4caf50;
+}
+
+.wrong {
+  background-color: red; /* Red */
+  border-color: #f44336;
+}
+
+.next-btn {
+  padding: 10px 20px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.next-btn:hover {
+  background-color: #1976d2;
+}
+
+.title {
+  font-size: 36px; /* Make the font size bigger */
+  font-weight: bold; /* Make it bold */
+  color: #1a1a1a; /* Dark color (almost black) */
+  text-align: center; /* Optional: center it */
+  margin: 20px 0;
+}
+
+.score {
+  text-align: center;
+  font-size: 24px;
+  color: #4caf50;
+}
